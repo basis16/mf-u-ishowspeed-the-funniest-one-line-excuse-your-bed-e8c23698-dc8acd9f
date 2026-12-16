@@ -6,7 +6,7 @@
 
 ## About
 
-One funny line, spoken by the bed itself, excusing why it will not let you get up — a warm dent, eight hours of work, and a cat who has already been promised the inheritance.
+One funny line (112 characters), spoken by the bed itself, excusing why it will not let you get up — a warm dent, eight hours of work, and a cat who has already been promised the inheritance. The twist lands in the last clause: the bed has already told the cat.
 
 ## The entry
 
